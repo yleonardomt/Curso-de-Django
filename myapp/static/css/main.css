@@ -1,0 +1,139 @@
+/* ===============================
+   RESET + BASE
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #0f172a; /* fondo oscuro elegante */
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/* ===============================
+   VARIABLES
+================================ */
+:root {
+  --primary: #38bdf8;
+  --primary-dark: #0284c7;
+  --bg-card: #020617;
+  --border: #1e293b;
+  --text-muted: #94a3b8;
+  --radius: 12px;
+}
+
+/* ===============================
+   LINKS
+================================ */
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+/* ===============================
+   CARDS
+================================ */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ===============================
+   TITLES
+================================ */
+h1, h2, h3, h4 {
+  color: #f8fafc;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: var(--text-muted);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+button {
+  background: var(--primary);
+  color: #020617;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+/* ===============================
+   INPUTS
+================================ */
+input, textarea, select {
+  width: 100%;
+  padding: 0.6rem;
+  background: #020617;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: #e5e7eb;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* ===============================
+   TABLE
+================================ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.8rem;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  text-align: left;
+  color: #f8fafc;
+}
+
+/* ===============================
+   UTILITIES
+================================ */
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.text-center { text-align: center; }

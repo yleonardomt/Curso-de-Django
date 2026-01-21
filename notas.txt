@@ -1,0 +1,12 @@
+---------------- Para inciar ---------------------------------------
+Para iniciar el proyecto: django-admin startproject core .
+Ejecutar un servidor: python manage.py runserver
+
+--------- Para hacer migracion en la base de datos -------------------
+
+Para crear aplicacion: python3 manage.py startapp myapp
+crea las migraciones según tus modelos: python manage.py makemigrations myapp
+Para actualiar los cambios: python3 manage.py migrate myapp
+----------     Panel de Administrador       --------------------
+
+sirve para crear un usuario administrador: python manage.py createsuperuser

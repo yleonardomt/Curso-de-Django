@@ -1,0 +1,24 @@
+{% extends 'layout/base.html' %}
+{% block content %}
+<h1>about.html</h1>
+<h2>-------------------------------------------------------------------------</h2>
+
+{% for p in proyectos%}
+    <div>
+        <h1>{{p.name}}</h1>
+        {% if p.done == False %}
+            <p>Pendiente ⏳</p>
+        {%else%}
+            <p>Completado ✅</p>
+        {%endif %}
+        
+        <div>
+            <button>Eliminar</button>
+
+            <button>Done✅</button>
+        </div>
+    </div>
+
+{% endfor %}
+<h2>-------------------------------------------------------------------------</h2>
+{% endblock %}
